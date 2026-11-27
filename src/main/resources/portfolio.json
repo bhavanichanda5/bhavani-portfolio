@@ -1,0 +1,75 @@
+{
+  "name": "Bhavani Chanda",
+  "title": "Java Backend Developer",
+  "tagline": "I build secure, scalable REST APIs with Java and Spring Boot.",
+  "location": "Bangalore, Karnataka, India",
+  "email": "bhavanichanda5@gmail.com",
+  "phone": "+91 7485992972",
+  "summary": "Motivated and detail-oriented BCA graduate with hands-on experience in Java backend development using Spring Boot. I design RESTful APIs, implement authentication with Spring Security and JWT, and build scalable applications on MySQL and PostgreSQL. I have a strong foundation in Core Java, OOP, Hibernate, JDBC and layered architecture, and a passion for building secure, efficient enterprise applications.",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/bhavani-chanda-1ba3b93b9/",
+    "github": "https://github.com/bhavanichanda5",
+    "leetcode": "https://leetcode.com/u/chbhavani/",
+    "shipment": "https://shipment-tracking-platform.onrender.com/",
+    "resume": "/Bhavani_Chanda_Resume.docx"
+  },
+  "stats": [
+    { "value": "8.13", "label": "BCA CGPA" },
+    { "value": "4", "label": "User roles secured with JWT" },
+    { "value": "6", "label": "Shipment lifecycle states" },
+    { "value": "2", "label": "Real-world projects" }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["Java", "SQL"] },
+    { "group": "Backend", "items": ["Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "JDBC", "Servlets", "JSP", "REST APIs"] },
+    { "group": "Databases", "items": ["PostgreSQL", "MySQL"] },
+    { "group": "Tools", "items": ["Postman", "Git", "GitHub", "Maven", "IntelliJ IDEA", "Eclipse", "Android Studio", "Visual Studio Code"] },
+    { "group": "Fundamentals", "items": ["Data Structures & Algorithms", "OOP", "Layered Architecture"] }
+  ],
+  "experience": [
+    {
+      "role": "Java Tech Stack Intern",
+      "company": "Infosys Springboard (Virtual Internship 7.0)",
+      "period": "Jun 2026 – Aug 2026",
+      "tech": ["Java", "Spring Boot", "Spring Security", "JWT", "Spring Data JPA", "Hibernate", "PostgreSQL", "Postman"],
+      "points": [
+        "Built a scalable backend for a Shipment Tracking & Delivery Visibility Platform covering the full shipment lifecycle and real-time tracking.",
+        "Designed RESTful APIs for shipment management, tracking, order processing and customer notifications.",
+        "Implemented JWT authentication and role-based authorization for Customer, Logistics Operator, Support Agent and Administrator roles.",
+        "Modelled normalized PostgreSQL schemas with JPA/Hibernate across users, shipments, warehouses and transit logs.",
+        "Implemented validated status transitions (Created, Picked Up, In Transit, Out for Delivery, Delivered, Failed Delivery), ETA updates and logistics analytics.",
+        "Followed Controller-Service-Repository layering with proper exception handling, and tested every API with Postman."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Shipment Tracking & Delivery Visibility Platform",
+      "badge": "Internship project · Live",
+      "description": "A role-based logistics backend that manages shipments end to end, from creation to delivery, with real-time status tracking, ETA updates and analytics.",
+      "tech": ["Java", "Spring Boot", "Spring Security", "JWT", "JPA", "PostgreSQL", "Render"],
+      "highlights": ["4 user roles with JWT security", "6-state shipment lifecycle with business validation", "Deployed on Render"],
+      "live": "https://shipment-tracking-platform.onrender.com/"
+    },
+    {
+      "title": "Citizen Complaint Portal: Your City, Your Voice",
+      "badge": "Android app · Jan – Mar 2025",
+      "description": "An Android app for reporting civic issues such as road damage, drainage and sanitation problems, with separate user and admin modules for complaint management and status tracking.",
+      "tech": ["Java", "Android Studio", "Firebase", "Google Maps API"],
+      "highlights": ["Live sync with Firebase Realtime Database", "Location tagging and navigation via Google Maps", "Notifications, feedback and service ratings"],
+      "github": "https://github.com/bhavanichanda5"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "school": "Udhna Citizen Commerce College & SPB College of Computer Applications & IT, Surat",
+      "period": "Jul 2022 – Apr 2025",
+      "detail": "CGPA: 8.13"
+    }
+  ],
+  "certifications": [
+    { "title": "GenAI Powered Data Analytics", "issuer": "Forage", "date": "Nov 2026" },
+    { "title": "Data Visualisation: Empowering Business with Effective Insights", "issuer": "Forage", "date": "Mar 2026" }
+  ]
+}
