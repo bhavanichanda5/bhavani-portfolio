@@ -87,7 +87,8 @@
     "Reports with CSV export and unit testing",
     "Dockerized application with GitHub Actions CI"
   ],
-  "live": "https://bhavani-portfolio-k623.onrender.com/"
+  "live": "https://deskflow-it-service-management.onrender.com",
+  "github": "https://github.com/bhavanichanda5/deskflow-it-service-management"
 }
 
   ],
