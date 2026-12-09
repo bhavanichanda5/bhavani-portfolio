@@ -11,7 +11,7 @@
     "github": "https://github.com/bhavanichanda5",
     "leetcode": "https://leetcode.com/u/chbhavani/",
     "shipment": "https://shipment-tracking-platform.onrender.com/",
-    "resume": "/Bhavani_Chanda_Resume1.pdf"
+    "resume": "/Bhavani_Chanda_Resume.pdf"
   },
   "stats": [
     { "value": "8.13", "label": "BCA CGPA" },
@@ -58,7 +58,38 @@
       "tech": ["Java", "Android Studio", "Firebase", "Google Maps API"],
       "highlights": ["Live sync with Firebase Realtime Database", "Location tagging and navigation via Google Maps", "Notifications, feedback and service ratings"],
       "github": "https://github.com/bhavanichanda5"
-    }
+    },
+    
+{
+  "title": "DeskFlow: IT Service Desk & Incident Management System",
+  "badge": "Full-Stack Project · Nov–Dec 2026",
+  "description": "A full-stack IT service management platform that streamlines incident reporting, ticket assignment, resolution workflows and SLA monitoring. Employees can raise IT issues, support agents can manage and resolve tickets, and admins can monitor operations through reports and dashboards.",
+  "tech": [
+    "React",
+    "Vite",
+    "Java 21",
+    "Spring Boot 3",
+    "Spring Security",
+    "JWT",
+    "PostgreSQL",
+    "Spring Data JPA",
+    "Hibernate",
+    "Docker",
+    "Swagger",
+    "GitHub Actions"
+  ],
+  "highlights": [
+    "Role-based authentication for Employee, Support Agent and Admin",
+    "Ticket lifecycle management with audit history",
+    "JWT authentication, BCrypt and account lockout protection",
+    "SLA monitoring with automatic ticket escalation",
+    "In-app notifications, filters and server-side pagination",
+    "Reports with CSV export and unit testing",
+    "Dockerized application with GitHub Actions CI"
+  ],
+  "live": "https://bhavani-portfolio-k623.onrender.com/"
+}
+
   ],
   "education": [
     {
