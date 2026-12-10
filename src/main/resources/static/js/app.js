@@ -42,7 +42,14 @@
         <span class="badge mono">${esc(p.badge)}</span>
         <h4>${esc(p.title)}</h4>
         <p class="muted">${esc(p.description)}</p>
-        <ul>${p.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>
+        ${p.problem ? `
+        <div class="tabs" role="tablist">
+          <button class="tab on" role="tab" aria-selected="true" data-tab="problem">Problem</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="solution">Solution</button>
+        </div>
+        <div class="tab-panel" data-panel="problem"><p class="muted">${esc(p.problem)}</p></div>
+        <div class="tab-panel" data-panel="solution" hidden><ul>${(p.solution || []).map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>` : ""}
+        ${p.highlights && p.highlights.length ? `<ul>${p.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
         <div class="chips">${chips(p.tech)}</div>
         <div class="proj-links">
           ${p.live ? `<a class="btn primary sm" href="${esc(p.live)}" target="_blank" rel="noopener">Live demo ↗</a>` : ""}
@@ -62,6 +69,15 @@
       <li><span>LinkedIn</span><a href="${esc(d.links.linkedin)}" target="_blank" rel="noopener">bhavani-chanda</a></li>
       <li><span>GitHub</span><a href="${esc(d.links.github)}" target="_blank" rel="noopener">bhavanichanda5</a></li>
       <li><span>LeetCode</span><a href="${esc(d.links.leetcode)}" target="_blank" rel="noopener">chbhavani</a></li>`;
+    document.querySelectorAll(".proj .tabs").forEach((bar) => {
+      const card = bar.closest(".proj");
+      bar.addEventListener("click", (e) => {
+        const b = e.target.closest(".tab");
+        if (!b) return;
+        bar.querySelectorAll(".tab").forEach((t) => { const on = t === b; t.classList.toggle("on", on); t.setAttribute("aria-selected", on); });
+        card.querySelectorAll(".tab-panel").forEach((pn) => { pn.hidden = pn.dataset.panel !== b.dataset.tab; });
+      });
+    });
     window.__email = d.email;
     observe();
   }

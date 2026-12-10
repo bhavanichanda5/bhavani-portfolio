@@ -14,24 +14,88 @@
     "resume": "/Bhavani_Chanda_Resume.pdf"
   },
   "stats": [
-    { "value": "8.13", "label": "BCA CGPA" },
-    { "value": "4", "label": "User roles secured with JWT" },
-    { "value": "6", "label": "Shipment lifecycle states" },
-    { "value": "2", "label": "Real-world projects" }
+    {
+      "value": "8.13",
+      "label": "BCA CGPA"
+    },
+    {
+      "value": "4",
+      "label": "User roles secured with JWT"
+    },
+    {
+      "value": "6",
+      "label": "Shipment lifecycle states"
+    },
+    {
+      "value": "2",
+      "label": "Real-world projects"
+    }
   ],
   "skills": [
-    { "group": "Languages", "items": ["Java", "SQL"] },
-    { "group": "Backend", "items": ["Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "JDBC", "Servlets", "JSP", "REST APIs"] },
-    { "group": "Databases", "items": ["PostgreSQL", "MySQL"] },
-    { "group": "Tools", "items": ["Postman", "Git", "GitHub", "Maven", "IntelliJ IDEA", "Eclipse", "Android Studio", "Visual Studio Code"] },
-    { "group": "Fundamentals", "items": ["Data Structures & Algorithms", "OOP", "Layered Architecture"] }
+    {
+      "group": "Languages",
+      "items": [
+        "Java",
+        "SQL"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "Spring Boot",
+        "Spring Security",
+        "Spring Data JPA",
+        "Hibernate",
+        "JDBC",
+        "Servlets",
+        "JSP",
+        "REST APIs"
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        "PostgreSQL",
+        "MySQL"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Postman",
+        "Git",
+        "GitHub",
+        "Maven",
+        "IntelliJ IDEA",
+        "Eclipse",
+        "Android Studio",
+        "Visual Studio Code"
+      ]
+    },
+    {
+      "group": "Fundamentals",
+      "items": [
+        "Data Structures & Algorithms",
+        "OOP",
+        "Layered Architecture"
+      ]
+    }
   ],
   "experience": [
     {
       "role": "Java Tech Stack Intern",
       "company": "Infosys Springboard (Virtual Internship 7.0)",
       "period": "Jun 2026 – Aug 2026",
-      "tech": ["Java", "Spring Boot", "Spring Security", "JWT", "Spring Data JPA", "Hibernate", "PostgreSQL", "Postman"],
+      "tech": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "JWT",
+        "Spring Data JPA",
+        "Hibernate",
+        "PostgreSQL",
+        "Postman"
+      ],
       "points": [
         "Built a scalable backend for a Shipment Tracking & Delivery Visibility Platform covering the full shipment lifecycle and real-time tracking.",
         "Designed RESTful APIs for shipment management, tracking, order processing and customer notifications.",
@@ -47,50 +111,63 @@
       "title": "Shipment Tracking & Delivery Visibility Platform",
       "badge": "Internship project · Live",
       "description": "A role-based logistics backend that manages shipments end to end, from creation to delivery, with real-time status tracking, ETA updates and analytics.",
-      "tech": ["Java", "Spring Boot", "Spring Security", "JWT", "JPA", "PostgreSQL", "Render"],
-      "highlights": ["4 user roles with JWT security", "6-state shipment lifecycle with business validation", "Deployed on Render"],
+      "tech": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "JWT",
+        "JPA",
+        "PostgreSQL",
+        "Render"
+      ],
+      "highlights": [
+        "4 user roles with JWT security",
+        "6-state shipment lifecycle with business validation",
+        "Deployed on Render"
+      ],
       "live": "https://shipment-tracking-platform.onrender.com/"
     },
     {
       "title": "Citizen Complaint Portal: Your City, Your Voice",
       "badge": "Android app · Jan – Mar 2025",
       "description": "An Android app for reporting civic issues such as road damage, drainage and sanitation problems, with separate user and admin modules for complaint management and status tracking.",
-      "tech": ["Java", "Android Studio", "Firebase", "Google Maps API"],
-      "highlights": ["Live sync with Firebase Realtime Database", "Location tagging and navigation via Google Maps", "Notifications, feedback and service ratings"],
+      "tech": [
+        "Java",
+        "Android Studio",
+        "Firebase",
+        "Google Maps API"
+      ],
+      "highlights": [
+        "Live sync with Firebase Realtime Database",
+        "Location tagging and navigation via Google Maps",
+        "Notifications, feedback and service ratings"
+      ],
       "github": "https://github.com/bhavanichanda5"
     },
-    
-{
-  "title": "DeskFlow: IT Service Desk & Incident Management System",
-  "badge": "Full-Stack Project · Nov–Dec 2026",
-  "description": "A full-stack IT service management platform that streamlines incident reporting, ticket assignment, resolution workflows and SLA monitoring. Employees can raise IT issues, support agents can manage and resolve tickets, and admins can monitor operations through reports and dashboards.",
-  "tech": [
-    "React",
-    "Vite",
-    "Java 21",
-    "Spring Boot 3",
-    "Spring Security",
-    "JWT",
-    "PostgreSQL",
-    "Spring Data JPA",
-    "Hibernate",
-    "Docker",
-    "Swagger",
-    "GitHub Actions"
-  ],
-  "highlights": [
-    "Role-based authentication for Employee, Support Agent and Admin",
-    "Ticket lifecycle management with audit history",
-    "JWT authentication, BCrypt and account lockout protection",
-    "SLA monitoring with automatic ticket escalation",
-    "In-app notifications, filters and server-side pagination",
-    "Reports with CSV export and unit testing",
-    "Dockerized application with GitHub Actions CI"
-  ],
-  "live": "https://deskflow-it-service-management.onrender.com",
-  "github": "https://github.com/bhavanichanda5/deskflow-it-service-management"
-}
-
+    {
+      "title": "DeskFlow: IT Service Desk & Incident Management System",
+      "badge": "Full-stack project · Live · Nov–Dec 2026",
+      "description": "A help-desk platform where employees report IT issues, admins assign them, and agents resolve them within SLA deadlines.",
+      "problem": "IT issues are reported over chat and email, so tickets get lost, nobody knows who owns them, and deadlines are missed without anyone noticing.",
+      "solution": [
+        "One ticket lifecycle (Open to Closed) with a full audit history",
+        "Role-based access for Employee, Agent and Admin using JWT",
+        "Automatic SLA escalation, notifications and CSV reports"
+      ],
+      "highlights": [],
+      "tech": [
+        "React",
+        "Spring Boot 3",
+        "Spring Security",
+        "JWT",
+        "PostgreSQL",
+        "Docker",
+        "Swagger",
+        "GitHub Actions"
+      ],
+      "live": "https://deskflow-it-service-management.onrender.com",
+      "github": "https://github.com/bhavanichanda5/deskflow-it-service-management"
+    }
   ],
   "education": [
     {
@@ -101,7 +178,15 @@
     }
   ],
   "certifications": [
-    { "title": "GenAI Powered Data Analytics", "issuer": "Forage", "date": "Nov 2026" },
-    { "title": "Data Visualisation: Empowering Business with Effective Insights", "issuer": "Forage", "date": "Mar 2026" }
+    {
+      "title": "GenAI Powered Data Analytics",
+      "issuer": "Forage",
+      "date": "Nov 2026"
+    },
+    {
+      "title": "Data Visualisation: Empowering Business with Effective Insights",
+      "issuer": "Forage",
+      "date": "Mar 2026"
+    }
   ]
 }

@@ -87,3 +87,12 @@ footer{border-top:1px solid var(--bd);padding:1.6rem 0;font-size:.85rem;color:va
   .projects{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+
+/* problem / solution tabs */
+.tabs{display:inline-flex;gap:.3rem;margin-top:1rem;padding:.25rem;background:var(--bg);border:1px solid var(--bd);border-radius:99px;align-self:flex-start}
+.tab{font:inherit;font-size:.8rem;font-weight:600;padding:.35rem 1rem;border:0;border-radius:99px;background:transparent;color:var(--mut);cursor:pointer;transition:background .2s,color .2s}
+.tab.on{background:var(--grad);color:#0a0f1f}
+.tab:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.tab-panel{margin-top:.6rem;min-height:5.5rem}
+.tab-panel[hidden]{display:none}
+.tab-panel p{margin-top:.6rem;font-size:.94rem}
